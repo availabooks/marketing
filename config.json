@@ -1,5 +1,5 @@
 {
-  "title": "Introduction ot Marketing",
+  "title": "Introduction to Marketing",
   "authors": [
     "Gove Allen"
   ],
@@ -9,11 +9,20 @@
   "versions": {
     "default": {
       "chapters": [
-        {
-          "id": "coming-soon",
-          "title": "Coming Soon",
-          "filename": "1.html"
-        }
+        { "id": "introduction", "title": "Marketing in an AI Era", "filename": "1.html" },
+        { "id": "strategy", "title": "Marketing Strategy and Planning", "filename": "2.html" },
+        { "id": "environment", "title": "The Marketing Environment", "filename": "3.html" },
+        { "id": "consumer-behavior", "title": "Consumer Behavior", "filename": "4.html" },
+        { "id": "business-markets", "title": "Business Markets and Buyer Behavior", "filename": "5.html" },
+        { "id": "research-analytics", "title": "Marketing Research and Analytics", "filename": "6.html" },
+        { "id": "segmentation-positioning", "title": "Segmentation, Targeting and Positioning", "filename": "7.html" },
+        { "id": "products-brands", "title": "Products, Services and Brands", "filename": "8.html" },
+        { "id": "pricing", "title": "Pricing", "filename": "9.html" },
+        { "id": "channels-retail", "title": "Channels, Retail and the Customer Journey", "filename": "10.html" },
+        { "id": "communications", "title": "Integrated Marketing Communications", "filename": "11.html" },
+        { "id": "digital-social", "title": "Digital, Social and Search Marketing", "filename": "12.html" },
+        { "id": "ethics-responsible-ai", "title": "Ethics, Responsible AI and Sustainability", "filename": "13.html" },
+        { "id": "marketing-plan", "title": "Capstone: The Marketing Plan", "filename": "14.html" }
       ]
     }
   }
